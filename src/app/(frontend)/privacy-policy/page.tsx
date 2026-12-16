@@ -167,35 +167,19 @@ export default function PrivacyPolicyPage() {
             <HeadingText className="text-2xl font-semibold mb-2 scroll-mt-(--padding-y)">
               1. Introduction
             </HeadingText>
-
-            <div className="space-y-3">
-              <BodyText>
-                Welcome to Code3 Innovative Solutions Pvt. Ltd.
-                (&quot;Code3IS&quot;, &quot;we&quot;, &quot;our&quot;, or
-                &quot;us&quot;). We respect your privacy and are committed to
-                protecting your personal data.
-              </BodyText>
-
-              <BodyText>
-                This Privacy Policy explains how we collect, use, process,
-                store, and safeguard your information when you visit our website
-                (https://www.code3is.com/), interact with our advertisements,
-                submit enquiry or lead generation forms, or engage with our
-                professional services.
-              </BodyText>
-
-              <BodyText>
-                Our services include website development, website redesign,
-                software development, branding, digital marketing, white-label
-                development, outsourcing, and technology partnerships.
-              </BodyText>
-
-              <BodyText>
-                This Privacy Policy also applies to information submitted
-                through third-party advertising platforms, including Facebook
-                and Instagram Instant Forms operated through Meta Lead Ads.
-              </BodyText>
-            </div>
+            <BodyText>
+              Welcome to Code3 Innovative Solutions Pvt. Ltd.
+              (&quot;Code3is&quot;, &quot;we&quot;, &quot;our&quot;, or
+              &quot;us&quot;). We respect your privacy and are committed to
+              protecting your personal data. This Privacy Policy outlines how we
+              collect, use, process, and safeguard your information when you
+              visit our website (https://www.code3is.com/), interact with our
+              advertisements, submit business enquiries or lead generation
+              forms, and engage with our web development, branding, performance
+              marketing, white-label development, and outsourcing services. This
+              Privacy Policy also applies to information submitted through
+              Facebook and Instagram Instant Forms and Meta Lead Ads.
+            </BodyText>
           </div>
 
           {/* Section 2: Definitions */}
@@ -243,78 +227,53 @@ export default function PrivacyPolicyPage() {
             <HeadingText className="text-2xl font-semibold mb-2 scroll-mt-(--padding-y)">
               3. Information We Collect
             </HeadingText>
-
-            <BodyText>
-              Depending on how you interact with our Website, advertisements, or
-              services, we may collect the following categories of information:
-            </BodyText>
-
-            <ul className="list-disc pl-6 space-y-1 mt-2">
+            <ul className="list-disc pl-6 space-y-1 ">
               <li>
-                <strong>Personal Information:</strong> Full name, email address,
-                phone number, and other contact details that you voluntarily
-                provide to us.
+                <strong>Personal Information:</strong> Name, email address,
+                phone number, company name, and company website when you
+                voluntarily provide them to us.
               </li>
-
               <li>
-                <strong>Business Information:</strong> Company name, company
-                website, business type, professional designation, and other
-                relevant business details.
+                <strong>Contact Form Information:</strong> Details submitted via
+                our &quot;Start A Project&quot; or contact forms.
               </li>
-
-              <li>
-                <strong>Contact Form Information:</strong> Details submitted
-                through our &quot;Start A Project&quot;, contact, consultation,
-                and business enquiry forms.
-              </li>
-
               <li>
                 <strong>Business Enquiries:</strong> Information related to your
-                business requirements, existing systems, project goals,
-                estimated budget, and project timeline.
+                business requirements, existing systems, and project goals.
               </li>
-
               <li>
                 <strong>Advertising and Lead Form Information:</strong>{" "}
-                Information voluntarily submitted through advertising campaigns
-                and lead generation forms, including Meta Lead Ads, Facebook
-                Instant Forms, Instagram Instant Forms, and other advertising
-                platforms.
+                Information voluntarily submitted through advertising campaigns,
+                including Meta Lead Ads, Facebook Instant Forms, and Instagram
+                Instant Forms.
               </li>
-
               <li>
-                <strong>Lead Qualification Information:</strong> Responses
+                <strong>Lead Qualification Information:</strong> Information
                 regarding your service requirements, estimated project budget,
-                purchasing authority, project timeline, outsourcing
-                requirements, monthly project volume, and preferred partnership
-                model.
+                project timeline, business role, development outsourcing
+                requirements, monthly project volume, and partnership
+                preferences.
               </li>
-
               <li>
                 <strong>Communication Information:</strong> Information shared
-                during business communications through email, telephone,
-                WhatsApp, meetings, or other communication channels.
+                during business enquiries and communications through email,
+                telephone, WhatsApp, or other communication channels.
               </li>
-
               <li>
                 <strong>Technical Information:</strong> IP address, browser
                 type, operating system, and Internet Service Provider (ISP).
               </li>
-
               <li>
                 <strong>Device Information:</strong> Device type, screen
-                resolution, and device identifiers.
+                resolution, and unique device identifiers.
               </li>
-
               <li>
                 <strong>Cookies:</strong> Small data files stored on your device
-                that may help us understand usage patterns.
+                that track usage patterns.
               </li>
-
               <li>
                 <strong>Analytics Data:</strong> Navigational data, page views,
-                clickstream data, and advertising interaction information, where
-                applicable.
+                and clickstream data.
               </li>
             </ul>
           </div>
@@ -324,68 +283,42 @@ export default function PrivacyPolicyPage() {
             <HeadingText className="text-2xl font-semibold mb-2 scroll-mt-(--padding-y)">
               4. How We Use Information
             </HeadingText>
-
-            <BodyText>
-              We may use the information we collect for the following purposes:
-            </BodyText>
-
-            <ul className="list-disc pl-6 space-y-1 mt-2">
+            <ul className="list-disc pl-6 space-y-1 ">
+              <li>Respond to project enquiries and provide quotations.</li>
               <li>
-                Respond to business enquiries, project requests, and
-                consultation requests.
+                Deliver web development, branding, and marketing services.
               </li>
-
               <li>
-                Understand your business requirements and provide relevant
-                proposals, quotations, and recommendations.
+                Evaluate project requirements, estimated budgets, timelines, and
+                the suitability of our services.
               </li>
-
               <li>
-                Evaluate project suitability, service requirements, and
-                potential business or white-label partnerships.
+                Discuss white-label development, outsourcing, and technology
+                partnership opportunities.
               </li>
-
               <li>
-                Contact you through email, telephone, WhatsApp, or other
-                appropriate communication channels regarding your submitted
-                enquiry, subject to applicable consent requirements.
+                Contact prospective clients regarding their submitted enquiries
+                through email, telephone, or WhatsApp, subject to applicable
+                consent and communication requirements.
               </li>
-
               <li>
-                Schedule consultations, meetings, project discussions, and
-                follow-up communications.
+                Schedule consultations, provide proposals, and conduct relevant
+                business follow-ups.
               </li>
-
               <li>
-                Deliver website development, software development, branding,
-                digital marketing, and white-label services.
+                Manage prospective client relationships and evaluate the
+                effectiveness of advertising and lead generation campaigns.
               </li>
-
               <li>
-                Manage business relationships and prospective customer
-                enquiries.
+                Improve website functionality, design, and user experience.
               </li>
-
+              <li>Analyze traffic and user interactions.</li>
               <li>
-                Measure advertising performance and evaluate the effectiveness
-                of our lead generation campaigns.
+                Communicate updates or promotional material (with consent).
               </li>
-
               <li>
-                Improve website functionality, design, services, and user
-                experience.
-              </li>
-
-              <li>Analyze website traffic and user interactions.</li>
-
-              <li>
-                Send promotional communications where appropriate consent has
-                been obtained.
-              </li>
-
-              <li>
-                Prevent fraud, maintain security, and comply with applicable
-                legal obligations.
+                Prevent fraud, ensure security, and comply with legal
+                obligations.
               </li>
             </ul>
           </div>
@@ -525,179 +458,31 @@ export default function PrivacyPolicyPage() {
             <HeadingText className="text-2xl font-semibold mb-2 scroll-mt-(--padding-y)">
               9. Third-Party Services
             </HeadingText>
-
-            <div className="space-y-3">
-              <BodyText>
-                We may use third-party service providers for website hosting,
-                analytics, advertising, business communications, customer
-                relationship management, and automation.
-              </BodyText>
-
-              <BodyText>
-                These services may include Google Analytics, Google Ads, Meta
-                advertising platforms, email service providers, cloud storage
-                platforms, and lead management tools.
-              </BodyText>
-
-              <BodyText>
-                Where service providers process personal information on our
-                behalf, their processing is subject to applicable contractual
-                and data protection requirements. Some third-party platforms may
-                also process information independently under their own privacy
-                policies.
-              </BodyText>
-            </div>
-
-            {/* Section 9.1: Meta Lead Ads */}
-            <div id="section-9-1" className="mt-6 space-y-3">
-              <HeadingText className="text-xl font-semibold mb-2 scroll-mt-(--padding-y)">
-                9.1 Meta Lead Ads and Instant Forms
-              </HeadingText>
-
-              <BodyText>
-                Code3 Innovative Solutions Pvt. Ltd. may use Meta advertising
-                services, including Facebook and Instagram Lead Ads and Instant
-                Forms, to collect enquiries from prospective clients,
-                businesses, startups, agencies, and technology partners.
-              </BodyText>
-
-              <BodyText>
-                When you voluntarily submit an Instant Form, we may receive the
-                contact information, business details, and qualification
-                responses that you provide or confirm within the form. Certain
-                contact details may be pre-filled by Meta based on your account
-                information.
-              </BodyText>
-
-              <BodyText>
-                You should review the information displayed in the form and
-                ensure that it is accurate before submitting your enquiry.
-              </BodyText>
-
-              <p className="font-semibold">
-                Information collected through Instant Forms
-              </p>
-
-              <ul className="list-disc pl-6 space-y-1">
-                <li>Full name, email address, and phone number.</li>
-
-                <li>Company name and business website.</li>
-
-                <li>
-                  Website development, redesign, and e-commerce development
-                  requirements.
-                </li>
-
-                <li>Estimated project budget and project timeline.</li>
-
-                <li>Professional role and decision-making authority.</li>
-
-                <li>White-label development and outsourcing requirements.</li>
-
-                <li>Monthly project volume and partnership preferences.</li>
-
-                <li>Other information voluntarily provided in the form.</li>
-              </ul>
-
-              <p className="font-semibold">
-                Purpose of collecting lead information
-              </p>
-
-              <ul className="list-disc pl-6 space-y-1">
-                <li>Responding to your submitted business enquiry.</li>
-
-                <li>
-                  Assessing your requirements and the suitability of our
-                  services.
-                </li>
-
-                <li>
-                  Providing quotations, proposals, consultations, and relevant
-                  service information.
-                </li>
-
-                <li>
-                  Discussing white-label development, outsourcing, and
-                  technology partnership opportunities.
-                </li>
-
-                <li>
-                  Following up through email, telephone, or WhatsApp, where
-                  permitted by applicable law and consent requirements.
-                </li>
-
-                <li>
-                  Managing prospective customer relationships and evaluating
-                  advertising campaign effectiveness.
-                </li>
-              </ul>
-
-              <p className="font-semibold">
-                Storage and access to lead information
-              </p>
-
-              <BodyText>
-                We may store submitted lead information in authorized business
-                systems, spreadsheets, customer relationship management systems,
-                or other lead management tools used to process and respond to
-                enquiries.
-              </BodyText>
-
-              <BodyText>
-                We do not sell, rent, or trade personal information collected
-                through Meta Lead Ads. Access to lead information is limited to
-                authorized personnel and service providers who require it for
-                the purposes described in this Privacy Policy.
-              </BodyText>
-
-              <p className="font-semibold">
-                Consent and communication preferences
-              </p>
-
-              <BodyText>
-                Submitting an enquiry allows us to respond to the specific
-                service requirements or partnership opportunities for which you
-                have expressed interest, subject to applicable legal and consent
-                requirements.
-              </BodyText>
-
-              <BodyText>
-                Submitting an enquiry does not automatically subscribe you to
-                unrelated newsletters or promotional communications. Separate
-                consent will be obtained where required.
-              </BodyText>
-
-              <BodyText>
-                You may request access, correction, or deletion of your
-                information, withdraw consent where applicable, or request that
-                we stop contacting you by using the contact details provided in
-                this Privacy Policy.
-              </BodyText>
-
-              <p className="font-semibold">
-                Meta&apos;s independent data processing
-              </p>
-
-              <BodyText>
-                Meta may independently collect and process your information
-                according to its own privacy policies and terms. We do not
-                control Meta&apos;s independent data processing activities.
-              </BodyText>
-
-              <BodyText>
-                For more information about how Meta processes personal
-                information, please refer to the{" "}
-                <a
-                  href="https://www.facebook.com/privacy/policy/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-highlight-text-color underline"
-                >
-                  Meta Privacy Policy
-                </a>
-                .
-              </BodyText>
-            </div>
+            <BodyText>
+              We may utilize third-party service providers for hosting,
+              automation, analytics, advertising, business communications, and
+              lead management, including Meta and Google Ads platforms. We may
+              use Meta Lead Ads and Facebook and Instagram Instant Forms to
+              collect business enquiries from prospective clients, businesses,
+              agencies, and technology partners. When you voluntarily submit an
+              Instant Form, we may receive your contact information, business
+              details, and responses to lead qualification questions. This
+              information is used to assess your requirements, provide
+              quotations, discuss development or white-label partnership
+              opportunities, and follow up regarding your submitted enquiry.
+              Lead information may be stored in authorized business systems,
+              spreadsheets, or customer relationship management tools. We do not
+              sell, trade, or rent personal information collected through
+              advertising lead forms. Access to this information is limited to
+              authorized personnel and service providers who require it for the
+              purposes described in this Privacy Policy. Third-party service
+              providers processing information on our behalf are subject to
+              applicable contractual and data protection requirements. Meta and
+              other advertising platforms may also independently process your
+              information in accordance with their own privacy policies.
+              Meta&apos;s Privacy Policy is available at
+              https://www.facebook.com/privacy/policy/.
+            </BodyText>
           </div>
 
           {/* Section 10: Data Sharing */}
@@ -752,35 +537,18 @@ export default function PrivacyPolicyPage() {
             <HeadingText className="text-2xl font-semibold mb-2 scroll-mt-(--padding-y)">
               11. Data Retention
             </HeadingText>
-
-            <div className="space-y-3">
-              <BodyText>
-                We retain personal information only for as long as reasonably
-                necessary to fulfill the purposes described in this Privacy
-                Policy, including responding to enquiries, providing services,
-                managing business relationships, resolving disputes, and
-                complying with applicable legal obligations.
-              </BodyText>
-
-              <BodyText>
-                Information collected through advertising campaigns and Instant
-                Forms may be retained while evaluating project requirements,
-                communicating with prospective clients, or pursuing relevant
-                business opportunities.
-              </BodyText>
-
-              <BodyText>
-                Retention periods may vary depending on the nature of the
-                information, the purpose for which it was collected, the status
-                of the business relationship, and applicable legal requirements.
-              </BodyText>
-
-              <BodyText>
-                When personal information is no longer required, we will take
-                reasonable steps to securely delete or anonymize it, subject to
-                applicable legal and contractual retention requirements.
-              </BodyText>
-            </div>
+            <BodyText>
+              We retain your Personal Data only for as long as necessary to
+              fulfill the purposes outlined in this Privacy Policy, including
+              resolving disputes, providing services, and complying with legal
+              obligations. Information collected through advertising campaigns
+              and Instant Forms may be retained while evaluating project
+              requirements, responding to enquiries, communicating with
+              prospective clients, or pursuing relevant business opportunities.
+              When personal information is no longer required, we take
+              reasonable steps to securely delete or anonymize it, subject to
+              applicable legal and contractual retention requirements.
+            </BodyText>
           </div>
 
           {/* Section 12: Data Security */}
@@ -873,71 +641,35 @@ export default function PrivacyPolicyPage() {
             <HeadingText className="text-2xl font-semibold mb-2 scroll-mt-(--padding-y)">
               15. Your Rights
             </HeadingText>
-
             <BodyText>
-              Depending on applicable data protection laws and your
-              jurisdiction, you may have the right to:
+              Depending on your jurisdiction, you may have the right to:
             </BodyText>
-
-            <ul className="list-disc pl-6 space-y-1 mt-2">
-              <li>Access the personal information we hold about you.</li>
-
+            <ul className="list-disc pl-6 space-y-1 mt-2 ">
+              <li>Access the personal data we hold about you.</li>
+              <li>Request correction of inaccurate data.</li>
+              <li>Request deletion of your personal data.</li>
+              <li>Opt-out of marketing communications.</li>
               <li>
-                Request correction or updating of inaccurate personal
-                information.
+                Withdraw consent where the processing of your personal
+                information is based on consent.
               </li>
-
-              <li>
-                Request deletion of your personal information, subject to
-                applicable legal requirements.
-              </li>
-
-              <li>Withdraw consent where processing is based on consent.</li>
-
-              <li>Opt out of promotional and marketing communications.</li>
-
               <li>
                 Request that we stop contacting you regarding a previously
                 submitted business enquiry.
               </li>
-
+              <li>
+                Request access, correction, or deletion of information submitted
+                through Facebook, Instagram, or other advertising lead forms.
+              </li>
               <li>
                 Raise a concern or grievance regarding the processing of your
                 personal information.
               </li>
-
               <li>
-                Exercise any other rights available under applicable data
-                protection laws.
+                Exercise your applicable privacy rights by contacting us at
+                contact@c3is.in.
               </li>
             </ul>
-
-            <div className="space-y-3 mt-3">
-              <BodyText>
-                To exercise your applicable rights or request the deletion of
-                information submitted through our Website or advertising lead
-                forms, please contact us at{" "}
-                <a
-                  href="mailto:contact@c3is.in"
-                  className="text-highlight-text-color underline"
-                >
-                  contact@c3is.in
-                </a>
-                .
-              </BodyText>
-
-              <BodyText>
-                We may request additional information where reasonably necessary
-                to verify your identity before processing your request.
-              </BodyText>
-
-              <BodyText>
-                We will respond to valid requests in accordance with applicable
-                data protection requirements. Withdrawal of consent does not
-                affect the lawfulness of processing carried out before such
-                withdrawal.
-              </BodyText>
-            </div>
           </div>
 
           {/* Section 16: Marketing Communications */}
@@ -945,47 +677,19 @@ export default function PrivacyPolicyPage() {
             <HeadingText className="text-2xl font-semibold mb-2 scroll-mt-(--padding-y)">
               16. Marketing Communications
             </HeadingText>
-
-            <div className="space-y-3">
-              <BodyText>
-                When you submit a business enquiry through our Website or
-                advertising lead forms, we may contact you regarding the
-                services, project requirements, or partnership opportunities for
-                which you have expressed interest.
-              </BodyText>
-
-              <BodyText>
-                Enquiry-related communications may include project discussions,
-                quotations, consultation scheduling, and relevant follow-ups
-                through email, telephone, or WhatsApp, subject to applicable
-                consent and communication requirements.
-              </BodyText>
-
-              <BodyText>
-                Where required, we will obtain separate consent before sending
-                newsletters, promotional offers, or marketing communications
-                unrelated to your original enquiry.
-              </BodyText>
-
-              <BodyText>
-                You may opt out of marketing communications at any time by using
-                the unsubscribe option provided in our emails, requesting that
-                we stop contacting you, or contacting us directly at{" "}
-                <a
-                  href="mailto:contact@c3is.in"
-                  className="text-highlight-text-color underline"
-                >
-                  contact@c3is.in
-                </a>
-                .
-              </BodyText>
-
-              <BodyText>
-                Opting out of marketing communications does not necessarily
-                prevent us from sending essential service-related or legally
-                required communications.
-              </BodyText>
-            </div>
+            <BodyText>
+              When you submit a business enquiry through our Website or
+              advertising lead forms, we may contact you regarding your project
+              requirements, requested services, or partnership opportunities
+              through email, telephone, or WhatsApp, subject to applicable
+              consent and communication requirements. Submitting an enquiry does
+              not automatically subscribe you to unrelated promotional
+              communications. If you have opted in, we may send you newsletters
+              or promotional materials regarding digital marketing, SEO, web
+              development, and other professional services. You can unsubscribe
+              at any time using the link provided in the emails or by contacting
+              us directly at contact@c3is.in.
+            </BodyText>
           </div>
 
           {/* Section 17: Third-Party Websites */}
