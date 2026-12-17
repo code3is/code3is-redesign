@@ -9,8 +9,8 @@ export const CONTACT_DETAILS = [
   {
     type: "email",
     icon:Mail,
-    label: "contact@code3is.com",
-    href: "mailto:contact@code3is.com",
+    label: "contact@code3is.in",
+    href: "mailto:contact@code3is.in",
   },
   {
     type: "address",
